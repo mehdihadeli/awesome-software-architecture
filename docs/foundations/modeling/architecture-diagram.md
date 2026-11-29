@@ -38,3 +38,4 @@
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
 - [drawsql.app](https://drawsql.app/)
 - [excalidraw.com](https://excalidraw.com/)
+- [intergrado/diacraft](https://github.com/intergrado/diacraft) - Open-source (MIT or Apache 2.0) diagram editor for desktop and browser, with C4 model, UML, BPMN and database stencils. Opens Visio, draw.io, LibreOffice Draw and DiaCraft files, saves editable .vsdx, .odg or .diacraft files, and has a CLI and an MCP server.
