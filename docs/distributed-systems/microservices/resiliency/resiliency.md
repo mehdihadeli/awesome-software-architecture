@@ -59,5 +59,9 @@
 - [Polly-Contrib/Simmy](https://github.com/Polly-Contrib/Simmy) - Simmy is a chaos-engineering and fault-injection tool, integrating with the Polly resilience project for .NET
 - [AhsanSheraz/pyresilience](https://github.com/AhsanSheraz/pyresilience) - pyresilience is a Python resilience library that applies Retry, Circuit Breaker, Timeout, Fallback, Bulkhead, Rate Limiter, and Cache policies to sync and async functions through a single decorator
 
+### JavaScript / TypeScript
+- [connor4312/cockatiel](https://github.com/connor4312/cockatiel) - A resilience library for Node.js and TypeScript implementing Retry, Circuit Breaker, Bulkhead, Timeout, and Rate Limiter policies
+- [boy-offi9-inc/reqkit](https://github.com/boy-offi9-inc/reqkit) - Small, composable HTTP resilience helpers for JavaScript - retry with exponential backoff and Retry-After awareness, deadlines/timeouts, and typed failure results
+
 ## Samples
 - [RehanSaeed/HttpClientSample](https://github.com/RehanSaeed/HttpClientSample) ⭐ A sample ASP.NET Core project showing how to configure the HttpClientFactory
