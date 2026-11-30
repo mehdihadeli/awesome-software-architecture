@@ -106,3 +106,4 @@
 - [PeterKneale/modular_monolith_saas](https://github.com/PeterKneale/modular_monolith_saas)
 - [youssefbennour/AspNetCore.Starter](https://github.com/youssefbennour/AspNetCore.Starter) - A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture
 - [CharlieDigital/dn8-modular-monolith](https://github.com/CharlieDigital/dn8-modular-monolith) ⭐ - A practical example of how to build modular monoliths ("momo") with .NET 8
+- [Zelo](https://github.com/JinPen-G/Zelo) | Project | JinPen-G/Zelo - TypeScript/NestJS foundation demonstrating explicit business-module contracts, module-owned SQL migrations, and shared React hosts.
