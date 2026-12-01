@@ -36,5 +36,6 @@
 - [ArchScript](https://archscript.dev) - Architecture as code: a small DSL for elements, domains, deployments (cluster/server/container) and relations, with an auto-laid-out diagram, built-in architecture rules and exports to Mermaid, PlantUML and Markdown. Runs in the browser; also available for VS Code, Mac, iPad and iPhone.
 - [C4 DSL Extension](https://marketplace.visualstudio.com/items?itemName=systemticks.c4-dsl-extension)
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
+- [rivusglobal/code-strata](https://github.com/rivusglobal/code-strata) - Maps Python, JavaScript/TypeScript and Go code into layers you define and shows the imports that break the layer rules, as one self-contained HTML page.
 - [drawsql.app](https://drawsql.app/)
 - [excalidraw.com](https://excalidraw.com/)
