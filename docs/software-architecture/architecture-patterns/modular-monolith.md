@@ -106,3 +106,7 @@
 - [PeterKneale/modular_monolith_saas](https://github.com/PeterKneale/modular_monolith_saas)
 - [youssefbennour/AspNetCore.Starter](https://github.com/youssefbennour/AspNetCore.Starter) - A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture
 - [CharlieDigital/dn8-modular-monolith](https://github.com/CharlieDigital/dn8-modular-monolith) ⭐ - A practical example of how to build modular monoliths ("momo") with .NET 8
+
+## Tools & Libraries
+
+- [modular-monolith/modular-monolith-rules](https://github.com/modular-monolith/modular-monolith-rules) - Pre-built ArchUnit rules for checking module boundaries, dependency cycles and communication contracts in Java modular monoliths.
