@@ -22,6 +22,7 @@
 ## Servers
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - Model Context Protocol Servers
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - A collection of MCP servers.
+- [Cloud Data Status MCP](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) - Free remote MCP server for checking live status and incidents across major cloud data warehouses and databases.
 - [upstash/context7](https://github.com/upstash/context7) - Context7 MCP Server -- Up-to-date code documentation for LLMs and AI code editors
 
 
