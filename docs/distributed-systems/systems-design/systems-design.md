@@ -29,6 +29,7 @@
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) - Learn System Design concepts and prepare for interviews using free resources
 - [codeKarle](https://www.youtube.com/channel/UCZEfiXy7PmtVTezYUvc4zZw)
 - [@AkhilSharmaTech Youtube Channel](https://www.youtube.com/@AkhilSharmaTech)
+- [design-gurus/grokking-system-design](https://github.com/design-gurus/grokking-system-design) - Free system design interview guide with building-block patterns, question walkthroughs, company guides, cheat sheets, and study plans
 
 ## Courses
 - [Grokking Modern System Design Interview for Engineers & Managers](https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers)
