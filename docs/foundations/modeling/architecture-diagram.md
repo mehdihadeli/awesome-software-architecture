@@ -2,6 +2,7 @@
 
 ## 📘 Resources
 - [shubhamgrg04/awesome-diagramming](https://github.com/shubhamgrg04/awesome-diagramming) - A curated collection of diagramming tools used by leading software engineering teams
+[Quantangle templates](https://github.com/Quant-angle-ai/templates) | Project | Quant-angle-ai/templates - Open-source, CI-validated JSON diagram templates covering cloud, data, security and other architectures
 
 ## 📕 Articles
 - [Diagrams as code 2.0](https://dev.to/simonbrown/diagrams-as-code-2-0-82k)
