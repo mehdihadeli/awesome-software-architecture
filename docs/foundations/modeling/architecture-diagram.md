@@ -35,6 +35,7 @@
 - [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) - Generation of diagram and flowchart from text in a similar manner as markdown
 - [ArchScript](https://archscript.dev) - Architecture as code: a small DSL for elements, domains, deployments (cluster/server/container) and relations, with an auto-laid-out diagram, built-in architecture rules and exports to Mermaid, PlantUML and Markdown. Runs in the browser; also available for VS Code, Mac, iPad and iPhone.
 - [C4 DSL Extension](https://marketplace.visualstudio.com/items?itemName=systemticks.c4-dsl-extension)
+- [Miragon C4 Modeler](https://c4.modeler.miragon.io) - Open-source (MIT) visual editor for the C4 model that reads and writes Structurizr DSL (`.c4` / `.dsl`) and changes only the lines an edit touches. System landscape, context, container and component views; runs in the browser and in VS Code. [Docs](https://miragon.github.io/modeler-suite/modelers/c4), [source](https://github.com/Miragon/modeler-suite).
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
 - [drawsql.app](https://drawsql.app/)
 - [excalidraw.com](https://excalidraw.com/)
