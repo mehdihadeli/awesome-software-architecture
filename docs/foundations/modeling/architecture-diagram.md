@@ -38,3 +38,4 @@
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
 - [drawsql.app](https://drawsql.app/)
 - [excalidraw.com](https://excalidraw.com/)
+- [IceShore](https://iceshore.ai/en/) - Architecture diagrams built from infrastructure code (Terraform, CloudFormation, Docker Compose, Kubernetes manifests and more) by an AI coding assistant through an MCP server, organized by use case.
