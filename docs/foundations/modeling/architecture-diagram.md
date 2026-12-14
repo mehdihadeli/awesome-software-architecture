@@ -38,3 +38,4 @@
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
 - [drawsql.app](https://drawsql.app/)
 - [excalidraw.com](https://excalidraw.com/)
+- [draft1.ai](https://www.draft1.ai) - Generate clean, editable draw.io architecture, cloud, network, and ER diagrams plus structured technical documentation directly from plain English (native .drawio XML export, interactive refinement, and optional code/MCP support).
