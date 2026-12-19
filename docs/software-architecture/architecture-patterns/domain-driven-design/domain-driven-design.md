@@ -221,6 +221,7 @@
 - [EventSourcing.NetCore/tree/main/Sample/Warehouse.MinimalAPI](https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample/Warehouse.MinimalAPI) ⭐
 - [oskardudycz/kandddinsky2024](https://github.com/oskardudycz/kandddinsky2024) ⭐
 - [oskardudycz/slim-down-your-aggregate/tree/main/csharp/Original](https://github.com/oskardudycz/slim-down-your-aggregate) ⭐
+- [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) - Production-grade Go DDD and CQRS template with value objects, race-safe idempotent commands, domain events with a transactional outbox, sqlc, and a 9-chapter tutorial.
 
 ## 📦 Libraries
 - [Eventuous/eventuous](https://github.com/Eventuous/eventuous) - Minimalistic Event Sourcing library for .NET
