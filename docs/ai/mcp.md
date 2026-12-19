@@ -40,6 +40,7 @@
 - [us/crw](https://github.com/us/crw) - Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scrape, /crawl, /search). 
 - [zcaceres/fetch-mcp](https://github.com/zcaceres/fetch-mcp) - A flexible HTTP fetching Model Context Protocol server.
 - [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) - Production ready MCP server with real-time search, extract, map & crawl.
+- [Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed offline Python 3.10+ CLI and zero-egress stdio MCP server (plus public read-only Streamable HTTP endpoint at quorumproof.com/mcp) for SHA-256/Ed25519 release manifest verification, exact-decimal .NET vs SQL Server rounding tie-outs, and multiset duplicate-row reconciliation.
 
 ## Samples
 
