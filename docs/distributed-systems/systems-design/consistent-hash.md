@@ -1,5 +1,8 @@
 # Consistent Hashing
 
+## 📘 Resources
+- [Modulo vs Consistent Hashing](https://learnarki.com/database-sharding/) - Interactive exercise that shows how many keys move when a shard is added
+
 ## 📕 Articles
 - [Everything You Need to Know About Consistent Hashing](https://newsletter.systemdesign.one/p/what-is-consistent-hashing)
 - [Introducing Consistent Hashing](https://itnext.io/introducing-consistent-hashing-9a289769052e)
