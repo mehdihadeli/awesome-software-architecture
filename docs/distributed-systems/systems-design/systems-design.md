@@ -10,6 +10,7 @@
 - [systemdesigncodex.com](https://systemdesigncodex.com/)
 - [systemdesign42/system-design-academy](https://github.com/systemdesign42/system-design-academy) - Newsletter to help busy software engineers become good at system design
 - [systemdesignschool.io](https://systemdesignschool.io/problems)
+- [ThinkLike](https://app.thinklike.dev/) - One free architecture puzzle a day to practice explaining design trade-offs. Registered users get limited free AI feedback. Additional puzzles require payment.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) - Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
 - [checkcheckzz/system-design-interview](https://github.com/checkcheckzz/system-design-interview) - System design interview for IT companies
 - [shashank88/system_design](https://github.com/shashank88/system_design) - Preparation links and resources for system design questions
