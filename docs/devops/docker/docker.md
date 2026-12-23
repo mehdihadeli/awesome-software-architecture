@@ -109,6 +109,7 @@
 - [Create a Private Docker Registry with Nexus](https://www.ivankrizsan.se/2016/06/09/create-a-private-docker-registry/)
 - [Streamline your container build and publish with .NET 8](https://devblogs.microsoft.com/dotnet/streamline-container-build-dotnet-8/)
 - [How To Run Docker in Docker Container [3 Easy Methods]](https://devopscube.com/run-docker-in-docker/)
+- [BuildKit in depth: Docker's build engine explained](https://depot.dev/blog/buildkit-in-depth) - How BuildKit turns a Dockerfile into a graph of operations, runs steps in parallel, and reuses cached layers
 
 ## 📹 Videos
 - [Complete Docker Course - From BEGINNER to PRO! (Learn Containers)](https://www.youtube.com/watch?v=RqTEHSBrYFw)
