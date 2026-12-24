@@ -29,6 +29,7 @@
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) - Learn System Design concepts and prepare for interviews using free resources
 - [codeKarle](https://www.youtube.com/channel/UCZEfiXy7PmtVTezYUvc4zZw)
 - [@AkhilSharmaTech Youtube Channel](https://www.youtube.com/@AkhilSharmaTech)
+- [duroteus/drawn-to-scale](https://github.com/duroteus/drawn-to-scale) - Open source browser game for practicing system design: build an architecture, run a load test and see where requests are lost
 
 ## Courses
 - [Grokking Modern System Design Interview for Engineers & Managers](https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers)
