@@ -38,3 +38,4 @@
 - [pierre3/PlantUmlClassDiagramGenerator](https://github.com/pierre3/PlantUmlClassDiagramGenerator) - This is a generator to create a class-diagram of PlantUML from the C# source code.
 - [drawsql.app](https://drawsql.app/)
 - [excalidraw.com](https://excalidraw.com/)
+- [FlowMint](https://flowmint-6gh.pages.dev) - Browser-based, client-side text-to-diagram studio that turns Mermaid, Markdown, or JSON into flowcharts, sequence diagrams, and architecture maps with SVG and 2x transparent PNG export.
