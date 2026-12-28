@@ -157,6 +157,7 @@
 - [phoenix-actions/test-reporting](https://github.com/phoenix-actions/test-reporting) - Displays test results from popular testing frameworks directly in GitHub
 - [peter-murray/workflow-application-token-action](https://github.com/peter-murray/workflow-application-token-action) - GitHub Action that will get a scoped short lived token for Actions workflows using a GitHub Application.
 - [golangci/golangci-lint-action](https://github.com/golangci/golangci-lint-action) - Official GitHub action for golangci-lint from its authors
+- [zipline-ci/fast-artifact](https://github.com/zipline-ci/fast-artifact) - Drop-in replacements for actions/upload-artifact and actions/download-artifact with parallel compression and transfer, for Linux and macOS runners
 
 ## 🚀 Samples
 - [actions/starter-workflows](https://github.com/actions/starter-workflows) - Accelerating new GitHub Actions workflows 
