@@ -11,6 +11,7 @@
 - [How to use Milvus to Store and Query Vector Embeddings](https://stephencollins.tech/posts/how-to-use-milvus-to-store-and-query-vector-embeddings)
 - [Introduction to Vector Search and Embeddings](https://stephencollins.tech/posts/introduction-to-vector-search-and-embeddings)
 - [Code Search with Vector Embeddings: A Transformer's Approach](https://stephencollins.tech/posts/code-search-with-vector-embeddings)
+- [Searching Qdrant, Milvus, and Pinecone via MCP](https://agentparts.dev/guides/vector-database-mcp-servers/)
 
 ## Videos
 - [Vector Database Explained | What is Vector Database?](https://www.youtube.com/watch?v=72XgD322wZ8)
